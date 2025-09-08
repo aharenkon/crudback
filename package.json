@@ -1,0 +1,26 @@
+{
+   "author": "Netology",
+   "dependencies": {
+      "@netlify/functions": "^2.6.3",
+      "@types/express": "^4.17.21",
+      "body-parser": "1.20.2",
+      "cors": "2.8.5",
+      "express": "^4.19.2",
+      "netlify-cli": "^17.23.2",
+      "netlify-lambda": "^2.0.16",
+      "serverless-http": "^3.2.0"
+   },
+   "description": "",
+   "engines": {
+      "node": ">=16.0.0"
+   },
+   "keywords": [],
+   "license": "ISC",
+   "main": "server.js",
+   "name": "backend",
+   "scripts": {
+      "build": "netlify deploy --prod"
+   },
+   "type": "module",
+   "version": "1.0.0"
+}
